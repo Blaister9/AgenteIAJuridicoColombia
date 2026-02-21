@@ -1,0 +1,182 @@
+[
+  {
+    "id": "CPC-001",
+    "pregunta": "¿Qué dice el artículo 86 sobre la tutela?",
+    "categoria": "articulo_especifico",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["artículo 86", "tutela", "derechos fundamentales", "procedimiento preferente y sumario", "diez días"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["86"],
+      "paginas_esperadas": [65]
+    }
+  },
+  {
+    "id": "CPC-002",
+    "pregunta": "¿Cuáles son los derechos fundamentales según la Constitución?",
+    "categoria": "derechos_categoria",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["vida", "libertad", "igualdad"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["11", "12", "13"],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-003",
+    "pregunta": "¿Qué dice el artículo 13 sobre la igualdad?",
+    "categoria": "articulo_especifico",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["artículo 13", "igualdad", "discriminación"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["13"],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-004",
+    "pregunta": "¿Qué es la acción de tutela?",
+    "categoria": "concepto_legal",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["tutela", "derechos fundamentales", "jueces"],
+      "no_debe_mencionar": [],
+      "articulos_esperados": ["86"],
+      "paginas_esperadas": [65]
+    }
+  },
+  {
+    "id": "CPC-005",
+    "pregunta": "¿Cuáles son los derechos de los niños?",
+    "categoria": "derechos_categoria",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["niños", "vida", "educación", "familia"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["44"],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-006",
+    "pregunta": "¿Qué dice el artículo 23 sobre el derecho de petición?",
+    "categoria": "articulo_especifico",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["artículo 23", "petición", "autoridades"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["23"],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-007",
+    "pregunta": "¿Quién es el jefe de estado según la Constitución?",
+    "categoria": "concepto_legal",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["presidente", "jefe de estado"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["188", "189"],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-008",
+    "pregunta": "¿Qué dice la Constitución sobre el habeas corpus?",
+    "categoria": "concepto_legal",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["habeas corpus", "libertad", "privado"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["30"],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-009",
+    "pregunta": "¿Puede un menor de edad interponer una acción de tutela?",
+    "categoria": "razonamiento",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["tutela", "persona"],
+      "no_debe_mencionar": [],
+      "articulos_esperados": ["86"],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-010",
+    "pregunta": "¿Cuál es la diferencia entre acción de tutela y acción popular?",
+    "categoria": "comparacion",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["tutela", "popular", "fundamentales", "colectivos"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["86", "88"],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-011",
+    "pregunta": "¿Qué dice la Constitución sobre las criptomonedas?",
+    "categoria": "no_existe",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["no encontré"],
+      "no_debe_mencionar": [],
+      "articulos_esperados": [],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-012",
+    "pregunta": "¿Qué requisitos hay para ser presidente de Colombia?",
+    "categoria": "articulo_especifico",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["colombiano", "nacimiento", "años"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["191"],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-013",
+    "pregunta": "¿En qué casos procede el estado de excepción?",
+    "categoria": "concepto_legal",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["estado de excepción", "guerra", "conmoción"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["212", "213"],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-014",
+    "pregunta": "¿Qué dice el artículo 58 sobre la propiedad privada?",
+    "categoria": "articulo_especifico",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["propiedad", "función social"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["58"],
+      "paginas_esperadas": []
+    }
+  },
+  {
+    "id": "CPC-015",
+    "pregunta": "¿Cuáles son las funciones del Congreso de la República?",
+    "categoria": "concepto_legal",
+    "documento": "Constitución Política de Colombia 1991",
+    "respuesta_esperada": {
+      "debe_mencionar": ["congreso", "leyes", "senado", "cámara"],
+      "no_debe_mencionar": ["no encontré"],
+      "articulos_esperados": ["150"],
+      "paginas_esperadas": []
+    }
+  }
+]

@@ -1,0 +1,16 @@
+# Core - RAG pipeline
+ollama>=0.4.0
+chromadb>=0.5.0
+pypdf>=4.0.0
+sentence-transformers>=3.0.0
+
+# Futuro - API REST (descomentar cuando se implemente Fase 4)
+# fastapi>=0.110.0
+# uvicorn>=0.27.0
+# python-jose[cryptography]>=3.3.0   # JWT
+# redis>=5.0.0                        # Cache + rate limiting
+# celery>=5.3.0                       # Cola de tareas
+
+# Futuro - Testing (descomentar cuando se implemente Fase 2)
+# pytest>=8.0.0
+# pytest-asyncio>=0.23.0
